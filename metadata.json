@@ -1,0 +1,5 @@
+{
+  "name": "SmartClip AI Manager",
+  "description": "A comprehensive short video asset management system with local AI-powered object detection (TensorFlow.js), orientation sorting, and batch processing capabilities.",
+  "requestFramePermissions": []
+}
